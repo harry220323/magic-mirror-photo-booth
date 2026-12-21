@@ -1,0 +1,10 @@
+MapleStory Font
+
+Copyright and all intellectual property rights belong to NEXON Korea Corporation.
+
+The MapleStory Font is provided free of charge to all users, including individuals and businesses, and may be used, distributed, bundled with software, and embedded in software. The font files must remain in the form distributed by NEXON; modifying or editing the font files is not permitted. Selling the font itself for a fee is prohibited.
+
+Source and official terms:
+https://maplestory.nexon.com/Media/Font
+
+The font is included in this project as supplied by the user. The original TTF files have not been modified.

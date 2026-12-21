@@ -1,0 +1,43 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Local credentials and device configuration
+.env
+.env.*
+!.env.example
+.npmrc
+.local-https/
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*password*.txt
+.openai/
+
+# Build exports, hosting checkouts, and private review material
+.sites/
+/design-review/
+/PROGRESS.md
+/LOCAL_HTTPS.md
+/AGENTS.md
+/Magic-Mirror*.html
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime models are downloaded from Google by the setup script
+/public/models/
+
+# Replaced assets
+/public/assets/characters/rabbit-princess/costume.png
+/public/assets/characters/rabbit-princess/crown.png
+/public/assets/characters/space-friend/
+/public/assets/themes/dinosaur-age.png
+/public/assets/themes/mirror-hall.png
+/src/characters/card-gallery-background.webp

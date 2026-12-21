@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 630 880" role="img" aria-labelledby="card-title">
+  <title id="card-title">{{NAME}}</title>
+  <style>
+    @font-face{font-family:MapleStory;src:url("{{FONT_BOLD}}") format("truetype");font-weight:700}
+    @font-face{font-family:MapleStory;src:url("{{FONT_LIGHT}}") format("truetype");font-weight:300}
+    text{font-family:MapleStory,sans-serif;font-weight:700}
+  </style>
+  <defs>
+    <linearGradient id="metal" x1="5%" y1="0%" x2="94%" y2="100%">
+      <stop stop-color="{{GOLD_SHADOW}}"/><stop offset=".11" stop-color="{{GOLD_LIGHT}}"/>
+      <stop offset=".21" stop-color="#fff9dc"/><stop offset=".33" stop-color="{{GOLD}}"/>
+      <stop offset=".49" stop-color="#b57a3c"/><stop offset=".57" stop-color="{{GOLD_LIGHT}}"/>
+      <stop offset=".7" stop-color="#f0c77e"/><stop offset=".83" stop-color="{{GOLD_SHADOW}}"/>
+      <stop offset=".94" stop-color="{{GOLD_LIGHT}}"/><stop offset="1" stop-color="#c79049"/>
+    </linearGradient>
+    <linearGradient id="cast" x2="18%" y2="100%">
+      <stop stop-color="#fffbe5"/><stop offset=".22" stop-color="{{GOLD_LIGHT}}"/>
+      <stop offset=".48" stop-color="{{GOLD}}"/><stop offset=".68" stop-color="#aa7134"/>
+      <stop offset=".86" stop-color="#efbf70"/><stop offset="1" stop-color="{{GOLD_SHADOW}}"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="3%" y1="5%" x2="94%" y2="85%">
+      <stop stop-color="{{DEEP}}"/><stop offset=".36" stop-color="{{DEEP}}"/>
+      <stop offset=".72" stop-color="{{MID}}"/><stop offset="1" stop-color="{{ACCENT}}"/>
+    </linearGradient>
+    <radialGradient id="paper" cx="39%" cy="29%" r="90%">
+      <stop stop-color="#fffdf6"/><stop offset=".53" stop-color="#FFF5E4"/>
+      <stop offset=".8" stop-color="#fff2df"/><stop offset="1" stop-color="{{PAPER_TINT}}"/>
+    </radialGradient>
+    <linearGradient id="enamel" x1="0%" y1="0%" x2="93%" y2="100%">
+      <stop stop-color="{{PEARL}}"/><stop offset=".25" stop-color="{{ACCENT}}"/>
+      <stop offset=".56" stop-color="{{MID}}"/><stop offset="1" stop-color="{{DEEP}}"/>
+    </linearGradient>
+    <radialGradient id="portraitBackdrop" cx="44%" cy="30%" r="88%">
+      <stop stop-color="#fffef8"/><stop offset=".58" stop-color="{{PAPER_TINT}}"/><stop offset="1" stop-color="{{ACCENT}}" stop-opacity=".24"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="65%" y2="100%">
+      <stop stop-color="#fffefa"/><stop offset=".38" stop-color="#fff8eb"/><stop offset=".68" stop-color="#fffaf1"/><stop offset="1" stop-color="#f2dfc5"/>
+    </linearGradient>
+    <linearGradient id="pearlInk" x1="20%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="white"/><stop offset=".28" stop-color="#fff6ee"/><stop offset=".59" stop-color="{{PEARL}}"/><stop offset="1" stop-color="{{ACCENT}}"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="20%" y2="100%">
+      <stop stop-color="{{MID}}"/><stop offset="1" stop-color="{{DEEP}}"/>
+    </linearGradient>
+    <linearGradient id="ruleGold" gradientUnits="userSpaceOnUse" x1="36" x2="592" y1="0" y2="0">
+      <stop stop-color="{{GOLD_SHADOW}}"/><stop offset=".42" stop-color="{{GOLD}}"/><stop offset=".63" stop-color="#f4db9b"/><stop offset="1" stop-color="{{GOLD_SHADOW}}"/>
+    </linearGradient>
+    <pattern id="portraitPearl" patternUnits="userSpaceOnUse" width="54" height="48">
+      <path d="M7 10l4-3 4 3-4 4ZM27 44l3-1" fill="{{ACCENT}}" opacity=".17"/>
+      <path d="M30 7l3-4 3 4-3 4Z" fill="#d0ae69" opacity=".2"/>
+      <path d="M39 31l4-4 4 4-4 4Z" fill="white" opacity=".58"/>
+      <circle cx="12" cy="36" r="1.5" fill="{{ACCENT}}" opacity=".16"/>
+      <circle cx="47" cy="15" r="1.5" fill="#bd9d5d" opacity=".19"/>
+    </pattern>
+
+    <!-- 속성 인장은 같은 원점을 사용하므로 메달·워터마크·종이 문양에 함께 쓰입니다. -->
+    <path id="sigil-heart" d="M0 18C-4 14-21 4-21-7C-21-18-8-23 0-13C8-23 21-18 21-7C21 4 4 14 0 18Z"/>
+    <path id="sigil-flame" fill-rule="evenodd" d="M1-23C6-10 17-10 14 1C18-1 19-5 19-6C28 9 14 21 1 21C-13 21-22 13-19 1C-17-6-12-10-13-15C-9-13-6-8-7-4C0-11 3-14 1-23ZM2 4C2 10-4 12-4 15C-4 19 4 20 7 15C9 11 5 8 2 4Z"/>
+    <path id="sigil-wind" d="M-21-5C-10-2-2-7 4-15C9-22 21-20 20-12C19-6 12-5 9-10C15-8 17-16 11-15C5-14 4 1-11 0C-15 0-19-2-21-5ZM-22 4C-10 9 0 5 8 1C15-3 22 0 21 6C20 10 15 11 12 8C16 9 18 5 14 5C8 4 3 13-9 11C-15 10-19 7-22 4ZM-14 14C-7 17 0 15 5 14C12 12 16 17 13 21C12 17 8 17 5 18C-3 22-10 19-14 14Z"/>
+    <path id="sigil-mountain" fill-rule="evenodd" d="M-23 16L-9-7L-4 0L6-20L24 16ZM-2 4L3 1L7 4L10 0L6-9ZM-14 7L-9 4L-6 7L-9 0Z"/>
+    <path id="sigil-crescent" d="M12-19C-3-17-9-5-4 6C0 14 11 17 21 10C15 22-4 24-14 13C-26 0-16-21 1-22C5-22 9-21 12-19Z"/>
+    <path id="sigil-star" d="M0-23L6-7L23-6L10 5L14 22L0 12L-14 22L-10 5L-23-6L-6-7Z"/>
+    <!-- 메달 전용 심볼입니다. 기존 배경 문양과 특별 능력 장식은 별도 인장을 사용합니다. -->
+    <path id="sigil-earth" fill-rule="evenodd" d="M-23 10L-10-8L-5-1L5-19L22 10ZM-1-3L5-9L11-3L5-14ZM-22 17L-18 13L-10 14L-8 19L-20 20ZM-4 18L1 13L8 14L14 18L11 21H-1ZM16 16L20 13L24 17L22 21H16Z"/>
+    <path id="sigil-dream" d="M0-23C4-7 7-4 23 0C7 4 4 7 0 23C-4 7-7 4-23 0C-7-4-4-7 0-23Z"/>
+    <path id="sigil-eye" fill-rule="evenodd" d="M-24 0Q0-27 24 0Q0 27-24 0ZM0-9A9 9 0 1 0 0 9A9 9 0 1 0 0-9ZM0-4A4 4 0 1 0 0 4A4 4 0 1 0 0-4Z"/>
+    <g id="sigil-atom">
+      <g fill="none" stroke="#f3d78c" stroke-width="2.6">
+        <ellipse rx="22" ry="8"/>
+        <ellipse rx="22" ry="8" transform="rotate(60)"/>
+        <ellipse rx="22" ry="8" transform="rotate(-60)"/>
+      </g>
+      <circle r="4"/>
+    </g>
+    <path id="spark" d="M0-9Q1.5-1.4 7 0Q1.5 1.4 0 9Q-1.5 1.4-7 0Q-1.5-1.4 0-9Z"/>
+    <g id="shield">
+      <path d="M0-21C5-17 13-15 19-15L17 3C16 12 10 17 0 22C-10 17-16 12-17 3L-19-15C-13-15-5-17 0-21Z" fill="url(#metal)" stroke="#764825" stroke-width="1.4"/>
+      <path d="M0-15Q7-11 13-11L12 3Q11 11 0 16Q-11 11-12 3L-13-11Q-7-11 0-15Z" fill="{{GOLD}}" stroke="#fff8d8" stroke-width="1.6"/>
+      <path d="M0-14V15Q-11 9-11 2L-12-10Q-6-11 0-14Z" fill="#fff2c2"/>
+    </g>
+    <g id="wand">
+      <path d="M-18 21L6-6" stroke="#734424" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-18 19L6-7" stroke="url(#cast)" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M7-22L11-14L20-13L14-6L15 3L7-1L-1 3L0-6L-6-13L3-14Z" fill="url(#cast)" stroke="#fff6ca" stroke-width="1.4"/>
+      <use href="#spark" transform="translate(-13 -9) scale(.52)" fill="#fff6c8"/>
+    </g>
+    <g id="stat-wind"><use href="#sigil-wind" fill="url(#cast)" stroke="#fff4c8" stroke-width="1"/></g>
+    <g id="stat-heart"><use href="#sigil-heart" fill="url(#cast)" stroke="#fff4c8" stroke-width="1"/></g>
+    <g id="sword" stroke="#fff4c8" stroke-width="1.3" stroke-linejoin="round">
+      <path d="M-9 4L12-18L21-21L18-12L-4 10Z" fill="url(#cast)"/>
+      <path d="M-6 7L17-17" stroke="#a96b33"/>
+      <path d="M-15 4L-4 15M-10 10L-19 19" stroke="url(#cast)" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="book" stroke="#fff4c8" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0-13Q-10-20-21-15V13Q-10 9 0 17Q10 9 21 13V-15Q10-20 0-13Z" fill="url(#cast)"/>
+      <path d="M0-13V17M-16-8Q-10-10-5-6M-16 1Q-10-1-5 3M16-8Q10-10 5-6M16 1Q10-1 5 3" fill="none" stroke="#86522d"/>
+    </g>
+    <path id="bolt" d="M5-22L-17 4H-3L-7 22L18-6H4Z" fill="url(#cast)" stroke="#fff4c8" stroke-width="1.5" stroke-linejoin="round"/>
+    <g id="brain" stroke="#fff4c8" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0-15C-4-24-15-20-16-12C-24-10-24 0-19 4C-22 12-14 17-9 15C-7 22-1 20 0 16C3 21 9 20 11 15C18 16 22 10 19 4C24-2 21-10 16-12C14-20 5-23 0-15Z" fill="url(#cast)"/>
+      <path d="M0-15V16M-15-10Q-6-10-8-3M-18 4Q-10 2-7 9M15-10Q6-10 8-3M18 4Q10 2 7 9" fill="none" stroke="#86522d" stroke-linecap="round"/>
+    </g>
+    <g id="planet" stroke="#fff4c8" stroke-width="1.4">
+      <circle r="14" fill="url(#cast)"/>
+      <path d="M-13-1C-22 3-26 9-22 12C-15 17 19 2 23-7C25-11 18-12 11-10" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-15 1C-22 5-24 9-21 11C-14 14 17 1 21-7" fill="none" stroke="#fff4c8" stroke-linecap="round"/>
+    </g>
+
+    <!-- 주조 장식의 밝은 능선과 어두운 홈을 분리해 정지 PNG에도 입체감이 남습니다. -->
+    <g id="leaf" fill="url(#cast)" stroke="#ac7239" stroke-width=".75">
+      <path d="M0 0C-6-2-10-9-9-17C-2-13 2-7 0 0Z"/>
+      <path d="M-7-14Q-4-6-1-2" fill="none" stroke="#fff0bf" stroke-width="1"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 0C17-2 33-15 41-35" fill="none" stroke="url(#metal)" stroke-width="2"/>
+      <use href="#leaf" transform="translate(10 -3) rotate(-32) scale(.72)"/>
+      <use href="#leaf" transform="translate(19 -8) rotate(65) scale(.86)"/>
+      <use href="#leaf" transform="translate(24 -12) rotate(-12) scale(.83)"/>
+      <use href="#leaf" transform="translate(31 -20) rotate(65) scale(.84)"/>
+      <use href="#leaf" transform="translate(34 -23) rotate(10) scale(.77)"/>
+      <use href="#leaf" transform="translate(39 -32) rotate(53) scale(.72)"/>
+    </g>
+    <g id="corner" stroke-linejoin="round">
+      <path d="M0 40C0 16 5 4 26 2L47 0C35 3 28 8 23 15C20 20 15 21 14 17C12 14 18 10 23 8C10 9 7 17 8 24C9 31 4 33 3 27Z" fill="url(#cast)" stroke="#86552c" stroke-width="1.3"/>
+      <path d="M2 29C3 12 8 6 22 4M15 16Q18 11 25 8" fill="none" stroke="#fff6d4" stroke-width="1.5"/>
+      <path d="M6 5L12 7L8 12L4 10Z" fill="url(#metal)" stroke="#9c6732" stroke-width=".9"/>
+    </g>
+    <g id="gem">
+      <path d="M0-21L18 0L0 23L-18 0Z" fill="url(#metal)" stroke="#8a572d" stroke-width="1.4"/>
+      <path d="M0-16L13 0L0 17L-13 0Z" fill="{{ACCENT}}" stroke="#fff4d4" stroke-width="1.1"/>
+      <path d="M0-16L-4-2L-13 0Z" fill="{{PEARL}}"/><path d="M0-16L13 0L4-2Z" fill="#fff0ed" opacity=".72"/>
+      <path d="M-13 0L-4-2L0 17Z" fill="{{MID}}"/><path d="M4-2L13 0L0 17Z" fill="{{DEEP}}"/>
+      <path d="M0-8L4-2L0 7L-4-2Z" fill="{{ACCENT}}"/><path d="M-6-4L-1-11" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+    <g id="wing">
+      <path d="M3 8C15 5 18-10 33-12C45-15 52-6 46-2C42 1 36-1 36-5C39-2 43-4 42-6C36-11 26-3 22 1C35-5 46 8 59 2C64 0 67-3 69-7C70 2 62 10 49 10C38 10 28 2 20 7C27 5 32 11 29 15C25 18 20 15 21 12C17 11 11 14 7 16Z" fill="url(#cast)" stroke="#986032" stroke-width="1.3"/>
+      <path d="M15 6Q32-15 43-8M30 2C42 1 53 13 65 1" fill="none" stroke="#fff6ce" stroke-linecap="round" stroke-width="1.6"/>
+    </g>
+    <g id="clasp"><use href="#wing"/><use href="#wing" transform="scale(-1 1)"/><use href="#gem"/></g>
+    <g id="jewel-corner">
+      <use href="#corner" transform="scale(.86)"/>
+      <g transform="translate(9 9)">
+        <g fill="url(#cast)" stroke="#a26c38" stroke-width=".9">
+          <path d="M0 1C-14 1-13-10-8-10C-3-10-1-4 0 1Z"/>
+          <path d="M0 1C-1-11 8-15 10-10C12-6 6-2 0 1Z"/>
+          <path d="M0 1C13-2 15 6 10 8C5 11 2 5 0 1Z"/>
+        </g>
+        <use href="#gem" transform="rotate(-40) scale(.37)"/>
+      </g>
+    </g>
+    <g id="medal">
+      <circle r="30" cy="1.4" fill="#925e35" opacity=".64"/>
+      <circle r="30" fill="url(#metal)" stroke="#945f31" stroke-width=".9"/>
+      <circle r="27.5" fill="url(#enamel)" stroke="#fff4c6" stroke-width="1.6"/>
+      <circle r="24.6" fill="none" stroke="{{DEEP}}" stroke-opacity=".42" stroke-width="1"/>
+      <path d="M-23-9Q-17-24 0-25" fill="none" stroke="white" stroke-opacity=".65" stroke-linecap="round" stroke-width="1.4"/>
+    </g>
+    <!-- 새 속성 메달은 공통 금속 프레임과 크리스털을 공유하고 내부에 카드 대표색을 씁니다. -->
+    <linearGradient id="attribute-rim-gold" x1="17%" y1="4%" x2="82%" y2="100%">
+      <stop stop-color="#94632e"/>
+      <stop offset=".18" stop-color="#fff0b9"/>
+      <stop offset=".39" stop-color="#d7ae60"/>
+      <stop offset=".61" stop-color="#94632e"/>
+      <stop offset=".81" stop-color="#fff0b9"/>
+      <stop offset="1" stop-color="#d7ae60"/>
+    </linearGradient>
+    <linearGradient id="attribute-symbol-gold" x2="24%" y2="100%">
+      <stop stop-color="#fff0b9"/>
+      <stop offset=".72" stop-color="#d7ae60"/>
+      <stop offset="1" stop-color="#a6753e"/>
+    </linearGradient>
+    <radialGradient id="attribute-enamel" cx="32%" cy="23%" r="79%">
+      <stop stop-color="{{ACCENT}}"/>
+      <stop offset="1" stop-color="{{DEEP}}"/>
+    </radialGradient>
+    <g id="attribute-medal-frame">
+      <circle r="37" fill="url(#attribute-rim-gold)" stroke="#94632e" stroke-width="1.4"/>
+      <circle r="33.3" fill="none" stroke="#fff0b9" stroke-width="1"/>
+      <circle r="30.5" fill="url(#attribute-enamel)" stroke="#94632e" stroke-width="1.3"/>
+      <circle r="28.3" fill="none" stroke="#fff0b9" stroke-opacity=".62" stroke-width=".85"/>
+      <path d="M-31-13A34 34 0 0 1-12-32" fill="none" stroke="#fff7d9" stroke-width="1.25" stroke-linecap="round"/>
+      <g transform="translate(0 -34)">
+        <path d="M0-8L7 0L0 8L-7 0Z" fill="url(#attribute-rim-gold)" stroke="#94632e" stroke-width=".65"/>
+        <path d="M0-5.8L5 0L0 5.8L-5 0Z" fill="#b38af0" stroke="#38204c" stroke-width=".65"/>
+        <path d="M0-5.8V0H-5Z" fill="#e4d2ff"/>
+        <path d="M0 0H5L0 5.8Z" fill="#644487"/>
+      </g>
+    </g>
+    <g id="vines" fill="currentColor">
+      <path d="M0 0C31-3 38-23 64-23C89-22 96-9 114-17C124-22 124-29 119-32C115-35 110-32 112-29" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M23-7Q22-20 35-26Q36-15 23-7ZM40-17Q47-5 60-10Q51-19 40-17ZM61-23Q68-37 84-37Q78-24 61-23ZM85-20Q96-11 102-12Q99-24 85-20Z"/>
+    </g>
+    <pattern id="damask" width="89" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <g color="{{DEEP}}" fill="{{DEEP}}">
+        <use href="#{{SIGIL}}" transform="translate(22 19) scale(.26)"/>
+        <use href="#vines" transform="translate(1 45) scale(.48)"/>
+        <use href="#vines" transform="translate(88 47) scale(-.36 .36)"/>
+        <use href="#spark" transform="translate(65 65) scale(.5)"/>
+      </g>
+    </pattern>
+    <path id="tile" d="M1 14Q10 12 13 2H166Q170 12 179 14V70Q168 73 166 83H13Q10 73 1 70Z"/>
+    <g id="statPlate">
+      <use href="#tile" transform="translate(0 1.5)" fill="#ac794c" opacity=".42"/>
+      <use href="#tile" fill="url(#metal)" stroke="{{GOLD_SHADOW}}" stroke-width="1"/>
+      <use href="#tile" transform="translate(2.7 2.4) scale(.97 .942)" fill="url(#plate)" stroke="#fffbed" stroke-width="1.4"/>
+      <path d="M76 36H159" stroke="{{GOLD}}" stroke-opacity=".5"/>
+      <use href="#medal" transform="translate(42 42) scale(1.04)"/>
+    </g>
+    <clipPath id="portraitClip"><rect width="{{PHOTO_W}}" height="{{PHOTO_H}}" rx="{{PHOTO_R}}"/></clipPath>
+    <clipPath id="faceClip"><rect x="21" y="21" width="588" height="838" rx="{{INNER_RADIUS}}"/></clipPath>
+    <clipPath id="namePanelClip"><rect x="20" y="20" width="590" height="99"/></clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="614" height="864" rx="{{RADIUS}}" fill="{{DEEP}}"/>
+  <g clip-path="url(#faceClip)">
+    <rect x="20" y="20" width="590" height="840" fill="url(#paper)"/>
+    <rect x="20" y="20" width="590" height="840" fill="url(#damask)" opacity="{{PATTERN_OPACITY}}"/>
+    <g clip-path="url(#namePanelClip)">
+      <rect x="20" y="20" width="590" height="99" fill="url(#silk)"/>
+      <g fill="#fff3dc" opacity=".078">
+        <use href="#{{SIGIL}}" transform="translate(333 93) rotate(-12) scale(1.04)"/>
+        <use href="#vines" color="#fff3dc" transform="translate(323 120) rotate(-22) scale(1.6)"/>
+        <use href="#vines" color="#fff3dc" transform="translate(425 76) rotate(-18) scale(1.3)"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none">
+    <rect x="16" y="16" width="598" height="848" rx="{{RAIL_RADIUS}}" stroke="#643f29" stroke-width="{{FRAME_BASE}}"/>
+    <rect x="16" y="16" width="598" height="848" rx="{{RAIL_RADIUS}}" stroke="url(#metal)" stroke-width="{{FRAME_W}}"/>
+    <rect x="12" y="12" width="606" height="856" rx="{{EDGE_RADIUS}}" stroke="#fff1c3" stroke-width="1.15"/>
+    <rect x="22" y="22" width="586" height="836" rx="{{INNER_RADIUS}}" stroke="url(#cast)" stroke-width="{{INNER_W}}"/>
+    <rect x="24" y="24" width="582" height="832" rx="{{INNER_RADIUS}}" stroke="#8c5a31" stroke-opacity=".64" stroke-width=".85"/>
+  </g>
+  <use href="#corner" transform="translate(24 24) scale({{CORNER_S}})"/>
+  <use href="#corner" transform="translate(606 24) scale(-{{CORNER_S}} {{CORNER_S}})"/>
+  <use href="#corner" transform="translate(24 856) scale({{CORNER_S}} -{{CORNER_S}})"/>
+  <use href="#corner" transform="translate(606 856) scale(-{{CORNER_S}} -{{CORNER_S}})"/>
+  <use href="#clasp" transform="translate(315 28) scale({{GEM_S}})"/>
+
+  <text x="78" y="51" font-size="21" fill="#ffedbc">{{CHARACTER_NAME}}</text>
+  <text x="49" y="100" font-size="{{NAME_SIZE}}" fill="#fff3de" stroke="#c69b63" stroke-width="1.1" paint-order="stroke">{{NAME}}</text>
+  <path d="M48 112H266C288 112 285 102 312 102C341 102 351 117 376 108C388 104 387 93 379 93C375 93 372 97 376 99" fill="none" stroke="url(#metal)" stroke-width="1.8"/>
+  <use href="#spark" transform="translate(54 112) scale(.6)" fill="#fff0bc"/>
+  <g transform="translate(543 74) scale(.82)">
+    {{ATTRIBUTE_MEDAL}}
+    <path d="M-48 35H48L54 43L48 52H-48L-54 43Z" fill="url(#silk)" stroke="url(#metal)" stroke-width="2"/>
+    <text y="47.5" text-anchor="middle" font-size="{{ATTR_SIZE}}" fill="#fff8e6">{{ATTR_CAPTION}}</text>
+  </g>
+  <image x="49" y="123" width="202" height="32" href="{{NAME_STARS}}"/>
+
+  <!-- 액자만 사진 위에 얹습니다. 인물과 의상은 촬영 파이프라인의 투명 합성 이미지를 사용합니다. -->
+  <g transform="translate({{PHOTO_X}} {{PHOTO_Y}})">
+    <rect x="-6" y="-4" width="{{PHOTO_OUT_W}}" height="{{PHOTO_OUT_H}}" rx="{{PHOTO_OUT_R}}" fill="#8c5839" opacity=".55"/>
+    <rect x="-6" y="-6" width="{{PHOTO_OUT_W}}" height="{{PHOTO_OUT_H}}" rx="{{PHOTO_OUT_R}}" fill="url(#cast)" stroke="#976336" stroke-width="1.2"/>
+    <rect x="-3.2" y="-3.2" width="{{PHOTO_RAIL_W}}" height="{{PHOTO_RAIL_H}}" rx="{{PHOTO_R}}" fill="url(#metal)" stroke="#fff9df" stroke-width="1.7"/>
+    <g clip-path="url(#portraitClip)">
+      {{PORTRAIT_BACKGROUND}}
+      <image x="{{IMAGE_X}}" y="{{IMAGE_Y}}" width="{{IMAGE_W}}" height="{{IMAGE_H}}" preserveAspectRatio="xMidYMid meet" href="{{PHOTO}}"/>
+    </g>
+    <rect width="{{PHOTO_W}}" height="{{PHOTO_H}}" rx="{{PHOTO_R}}" fill="none" stroke="#8e612d" stroke-width="1.1"/>
+    <use href="#jewel-corner" transform="translate(0 0) scale({{CORNER_S}})"/>
+    <use href="#jewel-corner" transform="translate({{PHOTO_W}} 0) scale(-{{CORNER_S}} {{CORNER_S}})"/>
+    <use href="#jewel-corner" transform="translate(0 {{PHOTO_H}}) scale({{CORNER_S}} -{{CORNER_S}})"/>
+    <use href="#jewel-corner" transform="translate({{PHOTO_W}} {{PHOTO_H}}) scale(-{{CORNER_S}} -{{CORNER_S}})"/>
+  </g>
+
+  <g transform="translate(0 {{STATS_Y}})">
+    <use href="#spark" transform="translate(44 12) scale(.84)" fill="url(#cast)"/>
+    <text x="61" y="19" font-size="21" fill="{{DEEP}}">{{STATS_HEADING}}</text>
+    <path d="M218 13H554" stroke="url(#ruleGold)" stroke-width="1.3"/>
+    <use href="#spark" transform="translate(570 13) scale(.76)" fill="url(#cast)"/>
+    <g transform="translate(0 {{TILES_Y}})">{{STAT_TILES}}</g>
+  </g>
+
+  <g transform="translate(0 {{ABILITY_Y}})">
+    <rect x="35" y="2" width="560" height="{{ABILITY_H}}" rx="22" fill="#aa7650" opacity=".42"/>
+    <rect x="35" width="560" height="{{ABILITY_H}}" rx="22" fill="url(#cast)" stroke="#976337" stroke-width="1.2"/>
+    <rect x="38" y="3" width="554" height="{{ABILITY_INNER_H}}" rx="20" fill="url(#plate)" stroke="#fff6d4" stroke-width="1.3"/>
+    <path d="M40 23Q40 5 59 5H571Q590 5 590 23V39H40Z" fill="url(#silk)"/>
+    <path d="M41 40H589" stroke="url(#ruleGold)" stroke-width="2.8"/>
+    <use href="#spark" transform="translate(63 22) scale(.75)" fill="#ffe4a8"/>
+    <text x="82" y="29" font-size="20" fill="#fff5e1">{{ABILITY_HEADING}}</text>
+    <use href="#vines" transform="translate(466 33) scale(.87 .7)" color="#fff4d3" opacity=".15"/>
+    {{ABILITY_BODY}}
+  </g>
+
+  <g transform="translate(0 {{FOOTER_Y}})">
+    <path d="M43-5H220M410-5H587" fill="none" stroke="url(#ruleGold)" stroke-width="1.2"/>
+    <text x="315" y="0" text-anchor="middle" font-size="14" fill="#85582e" letter-spacing="2">{{BRAND}}</text>
+    <text x="48" y="26" font-size="13" fill="{{DEEP}}">{{STUDIO}}</text>
+    <text x="582" y="12" text-anchor="end" font-size="12" fill="{{DEEP}}">{{NUMBER}}</text>
+    <text x="582" y="26" text-anchor="end" font-size="{{THEME_SIZE}}" letter-spacing=".9" fill="{{DEEP}}">{{THEME}}</text>
+  </g>
+  <use href="#clasp" transform="translate(315 852) scale({{GEM_S}} -{{GEM_S}})"/>
+</svg>
