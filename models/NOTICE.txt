@@ -1,0 +1,1 @@
+Unmodified MediaPipe models provided by Google. Source and model download URLs: https://github.com/harry220323/magic-mirror-photo-booth/blob/main/scripts/download-models.mjs
