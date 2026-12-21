@@ -1,3 +1,4 @@
+import { publicAsset } from './publicAsset'
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { useCamera } from './camera/useCamera'
 import { captureCompositePhoto, composePhoto, type CapturedPhoto } from './camera/captureCompositePhoto'
@@ -60,11 +61,11 @@ type Theme = {
 type ExperienceScreen = 'start' | 'introFlash' | 'theme' | 'themeOpening' | 'character' | 'transform' | 'card'
 const SUMMON_DURATION_MS = 1600
 const CARD_REVEAL_MS = 760
-const CARD_ENTRANCE_VIDEO = '/assets/cards/card-entrance.mp4?v=2'
-const MIRROR_HALL_ART = '/assets/themes/mirror-hall-scenes.webp?v=dream-door'
-const CHARACTER_SELECTION_ART = '/assets/characters/selection-background.png'
-const SPACE_EXPLORER_ART = '/assets/characters/space-explorer/helmet.png'
-const MIRROR_HALL_VIDEO = '/assets/themes/mirror-hall-scenes.mp4?v=dream-door'
+const CARD_ENTRANCE_VIDEO = publicAsset('/assets/cards/card-entrance.mp4?v=2')
+const MIRROR_HALL_ART = publicAsset('/assets/themes/mirror-hall-scenes.webp?v=dream-door')
+const CHARACTER_SELECTION_ART = publicAsset('/assets/characters/selection-background.png')
+const SPACE_EXPLORER_ART = publicAsset('/assets/characters/space-explorer/helmet.png')
+const MIRROR_HALL_VIDEO = publicAsset('/assets/themes/mirror-hall-scenes.mp4?v=dream-door')
 const PORTAL_GLOW_MS = 500
 const PORTAL_FLASH_IN_MS = 100
 
@@ -91,7 +92,7 @@ type NinjaId = keyof typeof NINJA_PROPS
 type PrincessId = keyof typeof PRINCESS_OVERLAYS
 
 function crownSource(character: PrincessId) {
-  return `/assets/characters/${PRINCESS_OVERLAYS[character].folder}/crown-sheet.png?v=royal-dresses`
+  return publicAsset(`/assets/characters/${PRINCESS_OVERLAYS[character].folder}/crown-sheet.png?v=royal-dresses`)
 }
 
 function isNinja(character: CharacterId): character is NinjaId {
@@ -228,31 +229,31 @@ function App() {
   const stageCharacters = {
     tigerNinja: {
       head: {
-        src: '/assets/characters/tiger-ninja/mask.png?v=85e98a06',
+        src: publicAsset('/assets/characters/tiger-ninja/mask.png?v=85e98a06'),
         style: getMaskOverlayStyle(faceTracking.face, TIGER_NINJA_MASK),
       },
       costume: {
-        src: '/assets/characters/tiger-ninja/costume.png',
+        src: publicAsset('/assets/characters/tiger-ninja/costume.png'),
         style: getCostumeOverlayStyle(poseTracking.pose, TIGER_NINJA_COSTUME),
       },
     },
     hawkNinja: {
       head: {
-        src: '/assets/characters/hawk-ninja/mask.png',
+        src: publicAsset('/assets/characters/hawk-ninja/mask.png'),
         style: getMaskOverlayStyle(faceTracking.face, HAWK_NINJA_MASK),
       },
       costume: {
-        src: '/assets/characters/hawk-ninja/costume.png?v=updated-armor',
+        src: publicAsset('/assets/characters/hawk-ninja/costume.png?v=updated-armor'),
         style: getCostumeOverlayStyle(poseTracking.pose, HAWK_NINJA_COSTUME),
       },
     },
     rhinoNinja: {
       head: {
-        src: '/assets/characters/rhino-ninja/mask.png?v=67369fe9',
+        src: publicAsset('/assets/characters/rhino-ninja/mask.png?v=67369fe9'),
         style: getMaskOverlayStyle(faceTracking.face, RHINO_NINJA_MASK),
       },
       costume: {
-        src: '/assets/characters/rhino-ninja/costume.png',
+        src: publicAsset('/assets/characters/rhino-ninja/costume.png'),
         style: getCostumeOverlayStyle(poseTracking.pose, RHINO_NINJA_COSTUME),
       },
     },
@@ -270,7 +271,7 @@ function App() {
         }),
       },
       costume: {
-        src: `/assets/characters/${settings.folder}/dress-sheet.png?v=royal-dresses`,
+        src: publicAsset(`/assets/characters/${settings.folder}/dress-sheet.png?v=royal-dresses`),
         style: getCostumeOverlayStyle(poseTracking.pose, {
           widthToShoulderScale: 2.4, shoulderAnchorY: 0.09,
           verticalOffsetToShoulderWidth: -0.15, assetAspectRatio: settings.dressRatio,
@@ -299,7 +300,7 @@ function App() {
       ? {
         head: { src: SPACE_EXPLORER_ART, style: getMaskOverlayStyle(faceTracking.face, SPACE_EXPLORER_HELMET) },
         costume: {
-          src: '/assets/characters/space-explorer/costume.png?v=ex07',
+          src: publicAsset('/assets/characters/space-explorer/costume.png?v=ex07'),
           style: getCostumeOverlayStyle(poseTracking.pose, SPACE_EXPLORER_COSTUME),
         },
       }
@@ -541,7 +542,7 @@ function App() {
     return (
       <main className={`mirror-intro-screen${isIntroPlaying ? ' is-playing' : ''}`}>
         {isIntroPlaying && <link rel="preload" as="image" href={MIRROR_HALL_ART} />}
-        <img className="mirror-intro-image" src="/assets/intro/magic-mirror.png" alt="" />
+        <img className="mirror-intro-image" src={publicAsset("/assets/intro/magic-mirror.png")} alt="" />
         {showMirrorCamera && (
           <div className="mirror-reflection-scene" aria-hidden="true">
             <div className="mirror-reflection-glass">
@@ -557,14 +558,14 @@ function App() {
         )}
         <img
           className="mirror-intro-image mirror-intro-frame"
-          src="/assets/intro/magic-mirror - 복사본.png"
+          src={publicAsset("/assets/intro/magic-mirror - 복사본.png")}
           alt=""
           draggable={false}
         />
         <video
           ref={introVideoRef}
           className="mirror-intro-video"
-          src="/assets/intro/portal-intro.mp4"
+          src={publicAsset("/assets/intro/portal-intro.mp4")}
           muted
           playsInline
           preload="auto"

@@ -1,9 +1,10 @@
+import { publicAsset } from '../publicAsset'
 import { FilesetResolver, ImageSegmenter } from '@mediapipe/tasks-vision'
 import type { MPMask } from '@mediapipe/tasks-vision'
 import { createPhotoSurface } from '../camera/captureCompositePhoto'
 
 const VISION_WASM_PATH = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/wasm'
-const SEGMENTER_MODEL_PATH = '/models/selfie_multiclass_256x256.tflite'
+const SEGMENTER_MODEL_PATH = publicAsset('/models/selfie_multiclass_256x256.tflite')
 const GUIDE_LONG_EDGE = 512
 
 let segmenterPromise: Promise<ImageSegmenter> | null = null

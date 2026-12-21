@@ -1,7 +1,8 @@
+import { publicAsset } from '../publicAsset'
 import { useEffect, useState, type RefObject } from 'react'
 import { FaceLandmarker, FilesetResolver } from '@mediapipe/tasks-vision'
 
-const MODEL_PATH = '/models/face_landmarker.task'
+const MODEL_PATH = publicAsset('/models/face_landmarker.task')
 const VISION_WASM_PATH = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/wasm'
 const PREVIEW_ASPECT_RATIO = 16 / 9
 

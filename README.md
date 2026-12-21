@@ -1,5 +1,7 @@
 # Magic Mirror Photo Booth
 
+[Try the live demo](https://harry220323.github.io/magic-mirror-photo-booth/)
+
 Magic Mirror is a browser-based photo booth that turns a webcam portrait into a personalized character card. Choose a character, try on their costume in the live preview, and save the finished card as a PNG.
 
 **Enter your name → Choose a theme and character → Try on the costume → Take a photo → Reveal and save your card**
@@ -41,4 +43,3 @@ The app processes the visitor’s name, webcam frames, and generated card in the
 
 - Tracking and segmentation use [Google MediaPipe](https://github.com/google-ai-edge/mediapipe).
 - This project uses the MapleStory typeface provided by NEXON. See the [official font terms](https://maplestory.nexon.com/Media/Font) and the [included copyright notice](public/assets/fonts/LICENSE.txt).
-

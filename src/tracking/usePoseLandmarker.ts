@@ -1,8 +1,9 @@
+import { publicAsset } from '../publicAsset'
 import { useEffect, useState, type RefObject } from 'react'
 import { FilesetResolver, PoseLandmarker } from '@mediapipe/tasks-vision'
 import { UPPER_BODY_TRACKING_SETTINGS } from './poseSettings'
 
-const MODEL_PATH = '/models/pose_landmarker_lite.task'
+const MODEL_PATH = publicAsset('/models/pose_landmarker_lite.task')
 const VISION_WASM_PATH = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.3.0/wasm'
 const PREVIEW_ASPECT_RATIO = 16 / 9
 export type PreviewPoint = { x: number; y: number }

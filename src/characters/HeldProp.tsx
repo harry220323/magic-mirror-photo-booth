@@ -1,3 +1,4 @@
+import { publicAsset } from '../publicAsset'
 import { useEffect, useLayoutEffect, useRef, type RefObject } from 'react'
 import type { RaisedHand } from '../tracking/usePoseLandmarker'
 import type { ImageSegmenter } from '@mediapipe/tasks-vision'
@@ -6,9 +7,9 @@ import { getSegmenter } from './removePhotoBackground'
 
 // 소품 PNG 전체에 대한 손잡이 중심 좌표와 어깨 폭 대비 표시 너비입니다.
 export const NINJA_PROPS = {
-  tigerNinja: { src: '/assets/characters/tiger-ninja/selection-prop.png', gripX: .26, gripY: .79, scale: 1.352 },
-  hawkNinja: { src: '/assets/characters/hawk-ninja/selection-prop.png', gripX: .49, gripY: .51, scale: .819 },
-  rhinoNinja: { src: '/assets/characters/rhino-ninja/selection-prop.png', gripX: .22, gripY: .71, scale: 1.209 },
+  tigerNinja: { src: publicAsset('/assets/characters/tiger-ninja/selection-prop.png'), gripX: .26, gripY: .79, scale: 1.352 },
+  hawkNinja: { src: publicAsset('/assets/characters/hawk-ninja/selection-prop.png'), gripX: .49, gripY: .51, scale: .819 },
+  rhinoNinja: { src: publicAsset('/assets/characters/rhino-ninja/selection-prop.png'), gripX: .22, gripY: .71, scale: 1.209 },
 }
 
 type PropArt = (typeof NINJA_PROPS)[keyof typeof NINJA_PROPS]

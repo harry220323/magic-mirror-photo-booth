@@ -1,5 +1,6 @@
+import { publicAsset } from '../publicAsset'
 // 캐릭터 합성 위치를 조정할 때 이 설정값만 수정하면 됩니다.
-export const DREAM_ART = '/assets/characters/dream-door'
+export const DREAM_ART = publicAsset('/assets/characters/dream-door')
 
 // 모자와 헬멧은 눈높이, 제복과 연단은 어깨 높이를 기준으로 배치합니다.
 export const DREAM_OVERLAYS = {
@@ -54,8 +55,8 @@ export const SPACE_EXPLORER_COSTUME = {
 
 // 두 표정의 비율과 눈높이를 공유해 머리 크기가 전환 중에도 같게 유지됩니다.
 export const FLUFFY_ALIEN_MASK = {
-  closedMouthSrc: '/assets/characters/fluffy-alien/mouth-closed.png',
-  openMouthSrc: '/assets/characters/fluffy-alien/alien.png',
+  closedMouthSrc: publicAsset('/assets/characters/fluffy-alien/mouth-closed.png'),
+  openMouthSrc: publicAsset('/assets/characters/fluffy-alien/alien.png'),
   widthToFaceScale: 2.25,
   eyeLineAnchorY: 0.56,
   verticalOffsetToFaceHeight: 0,

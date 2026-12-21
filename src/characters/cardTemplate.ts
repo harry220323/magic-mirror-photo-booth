@@ -1,3 +1,4 @@
+import { publicAsset } from '../publicAsset'
 import cardTemplate from './card-template.svg?raw'
 import { CARD_DESIGN } from './cardDesignSettings'
 import type { CardPreviewData } from './cardPreviewData'
@@ -31,8 +32,8 @@ async function loadFontAsDataUrl(path: string) {
 function loadEmbeddedMapleFonts() {
   if (!embeddedMapleFonts) {
     embeddedMapleFonts = Promise.all([
-      loadFontAsDataUrl('/assets/fonts/MapleStory-Bold.ttf'),
-      loadFontAsDataUrl('/assets/fonts/MapleStory-Light.ttf'),
+      loadFontAsDataUrl(publicAsset('/assets/fonts/MapleStory-Bold.ttf')),
+      loadFontAsDataUrl(publicAsset('/assets/fonts/MapleStory-Light.ttf')),
     ])
       .then(([bold, light]) => ({ bold, light }))
       .catch((error: unknown) => {
